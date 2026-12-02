@@ -1,1 +1,1 @@
-# this is Readme md file
+# this is the Devops workshop
